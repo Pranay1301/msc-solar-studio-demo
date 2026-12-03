@@ -1,2 +1,5 @@
-# msc-solar-studio-demo
-MSC Solar Studio – PV plant design demo (static build)
+# MSC Solar Studio – demo build
+
+Compiled static site served by GitHub Pages. Contains no keys or private data.
+
+Imagery: contains modified Copernicus Sentinel data; © OpenStreetMap contributors. Weather: NASA POWER.
